@@ -1,294 +1,349 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PranaFit Privacy Policy</title>
-
-<style>
-body {
-    font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: auto;
-    padding: 40px 20px;
-    line-height: 1.8;
-    color: #333;
-}
-
-.header {
-    border-bottom: 2px solid #F97316;
-    padding-bottom: 20px;
-    margin-bottom: 30px;
-}
-
-.logo {
-    color: #F97316;
-    font-size: 32px;
-    font-weight: bold;
-}
-
-nav {
-    margin-top: 15px;
-}
-
-nav a {
-    color: #F97316;
-    text-decoration: none;
-    margin-right: 20px;
-    font-weight: bold;
-}
-
-h1 {
-    color: #F97316;
-}
-
-h2 {
-    color: #F97316;
-    margin-top: 30px;
-}
-
-h3 {
-    margin-top: 20px;
-}
-
-.footer {
-    border-top: 1px solid #ddd;
-    margin-top: 50px;
-    padding-top: 20px;
-    color: #666;
-    font-size: 14px;
-}
-
-ul {
-    padding-left: 25px;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — PranaFit</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 820px; margin: 0 auto; padding: 24px; line-height: 1.6; color: #1a1a1a; background: #ffffff; }
+    h1 { color: #FC4C02; border-bottom: 2px solid #FC4C02; padding-bottom: 8px; }
+    h2 { color: #FC4C02; margin-top: 32px; }
+    h3 { color: #333; margin-top: 24px; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; vertical-align: top; }
+    th { background: #fff3ec; }
+    .updated { color: #666; font-style: italic; }
+    .nav { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid #eee; }
+    .nav a { margin-right: 16px; color: #FC4C02; text-decoration: none; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #eee; font-size: 14px; color: #666; }
+  </style>
 </head>
-
 <body>
 
-<div class="header">
-    <div class="logo">PranaFit</div>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-of-service.html">Terms of Service</a>
-         <a href="account-deletion.html">Account Deletion</a>
-    </nav>
+<div class="nav">
+  <a href="index.html">Home</a>
+  <a href="privacy-policy.html">Privacy Policy</a>
+  <a href="terms-of-service.html">Terms of Service</a>
+  <a href="account-deletion.html">Account Deletion</a>
 </div>
 
 <h1>Privacy Policy</h1>
+<p class="updated"><strong>Last Updated: December 2, 2026</strong></p>
 
-<p><strong>Last Updated: June 23, 2026</strong></p>
+<p>PranaFit ("PranaFit", "we", "our", or "us") operates the PranaFit mobile application and related services (the "Service"). This Privacy Policy explains what personal information we collect, how we use it, how we share it, how long we keep it, and the rights you have over it.</p>
 
-<p>PranaFit ("PranaFit", "we", "our", or "us") respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, disclose, and protect information when you use the PranaFit mobile application and related services.</p>
+<p>By using PranaFit, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree, please do not use the Service.</p>
 
-<p>By using PranaFit, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
+<p><strong>Data Controller:</strong> PranaFit is the data controller responsible for your personal information.<br>
+<strong>Contact:</strong> pranafitapp@gmail.com</p>
+
+<hr>
 
 <h2>1. Information We Collect</h2>
 
-<h3>Account Information</h3>
-<p>When you create an account, we may collect:</p>
+<h3>1.1 Account Information</h3>
+<p>When you create an account, we collect:</p>
 <ul>
-    <li>Full name</li>
-    <li>Email address</li>
-    <li>Password credentials (managed through Firebase Authentication)</li>
-    <li>Account preferences</li>
+  <li>Full name (display name)</li>
+  <li>Email address (for email-based accounts)</li>
+  <li>Phone number (for phone-based accounts, verified via SMS one-time code)</li>
+  <li>Account authentication credentials (managed by Firebase Authentication — we never see your password in plaintext)</li>
+  <li>Preferred public alias (optional)</li>
+  <li>Profile photo (optional)</li>
 </ul>
 
-<h3>Fitness and Profile Information</h3>
-<p>We may collect information you provide to personalize your fitness experience, including:</p>
+<h3>1.2 Phone Verification Data</h3>
+<p>If you register or sign in with a phone number, we collect:</p>
 <ul>
-    <li>Gender</li>
-    <li>Date of birth</li>
-    <li>Height</li>
-    <li>Weight</li>
-    <li>Activity level</li>
-    <li>Weekly workout frequency</li>
-    <li>Fitness goals</li>
-    <li>Workout preferences</li>
+  <li>Your mobile phone number in canonical E.164 format</li>
+  <li>A one-time verification code sent via SMS through <strong>SparrowSMS</strong>, our SMS delivery provider (Nepal)</li>
+  <li>Verification status (verified / unverified)</li>
+  <li>Your IP address and request timestamp, used only for security rate-limiting (to prevent OTP abuse)</li>
+</ul>
+<p>SparrowSMS receives your phone number and the OTP content for the sole purpose of delivering the SMS. SparrowSMS does not receive any other PranaFit data.</p>
+
+<h3>1.3 Fitness and Profile Information</h3>
+<p>We collect the information you provide during onboarding and profile setup:</p>
+<ul>
+  <li>Gender</li>
+  <li>Date of birth</li>
+  <li>Height, weight, and other body measurements</li>
+  <li>Activity level and experience level</li>
+  <li>Weekly workout frequency</li>
+  <li>Fitness goals</li>
+  <li>Preferred workout types</li>
+  <li>Training preferences and units</li>
 </ul>
 
-<h3>Workout and Activity Data</h3>
-<p>PranaFit may collect and store:</p>
+<h3>1.4 Workout and Activity Data</h3>
+<p>We collect workout information you create or generate through PranaFit:</p>
 <ul>
-    <li>Workout plans</li>
-    <li>Workout history</li>
-    <li>Workout completion records</li>
-    <li>Sets completed</li>
-    <li>Repetitions completed</li>
-    <li>Weight lifted</li>
-    <li>Exercise performance data</li>
-    <li>Daily activity tracking information</li>
-    <li>Fitness progress information</li>
+  <li>Workout plans and routines</li>
+  <li>Workout history, completed sets, reps, weights, times</li>
+  <li>Cardio session data (duration, distance, pace)</li>
+  <li>Exercise performance records and personal records</li>
+  <li>Fitness progress records</li>
+  <li>Daily activity summaries and streaks</li>
 </ul>
 
-<h3>Nutrition and Diet Data</h3>
-<p>PranaFit may collect and store:</p>
+<h3>1.5 Nutrition and Diet Data</h3>
+<p>We collect diet and nutrition information:</p>
 <ul>
-    <li>Diet plans</li>
-    <li>Nutrition programs</li>
-    <li>Diet completion records</li>
-    <li>Daily nutrition tracking information</li>
+  <li>Diet plans and templates</li>
+  <li>Selected meal options</li>
+  <li>Meal completion records</li>
+  <li>Diet completion history</li>
 </ul>
 
-<h3>Gamification Data</h3>
-<p>To provide motivation and engagement features, we may collect and store:</p>
+<h3>1.6 Progress Photos and Media</h3>
+<p>If you use our check-in or progress features, we may collect:</p>
 <ul>
-    <li>Points earned</li>
-    <li>Badges earned</li>
-    <li>Achievements</li>
-    <li>Leaderboard rankings</li>
-    <li>Participation statistics</li>
-    <li>Progress milestones</li>
+  <li>Progress photos (with optional weight and body measurements attached to a date)</li>
+  <li>Avatar / profile photos</li>
+  <li>Gym logos (if you are a gym owner)</li>
+  <li>Workout share cards you generate (these are created on your device and are not uploaded unless you explicitly share them)</li>
+</ul>
+<p>Photos are stored in <strong>Google Firebase Storage</strong> and are only accessible to you and — for gym member photos — to staff of the gym you belong to where relevant to your membership.</p>
+
+<h3>1.7 Gamification Data</h3>
+<p>To provide motivation and engagement features, we collect and store:</p>
+<ul>
+  <li>Points, levels, and rank</li>
+  <li>Badges earned, dates earned</li>
+  <li>Leaderboard rankings and monthly resets</li>
+  <li>Challenge participation, scores, standings, match results</li>
+  <li>Streak records</li>
 </ul>
 
-<h3>Gym Membership Information</h3>
-<p>If you join a gym through PranaFit, we may collect and store:</p>
+<h3>1.8 Gym Membership Information</h3>
+<p>If you join a gym through PranaFit, we collect and store:</p>
 <ul>
-    <li>Membership status</li>
-    <li>Membership plan</li>
-    <li>Membership start date</li>
-    <li>Membership end date</li>
-    <li>Assigned workout plans</li>
-    <li>Assigned diet plans</li>
+  <li>Gym name and gym ID</li>
+  <li>Membership status (active, frozen, expired)</li>
+  <li>Membership plan / package</li>
+  <li>Membership start and end dates</li>
+  <li>Assigned workout and diet plans</li>
+  <li>Attendance / check-in records</li>
+  <li>Assigned trainer or staff (if any)</li>
 </ul>
 
-<h3>Contact and Emergency Information</h3>
-<p>We may collect:</p>
+<h3>1.9 Emergency Contact (Gym Members Only)</h3>
+<p><strong>Emergency contact information is only collected for gym members</strong>, because gyms require it for physical safety during training. If you join a gym, you may be asked to provide:</p>
 <ul>
-    <li>Phone number</li>
-    <li>Address</li>
-    <li>Emergency contact name</li>
-    <li>Emergency contact phone number</li>
-    <li>Emergency contact relationship or status</li>
+  <li>Emergency contact name</li>
+  <li>Emergency contact phone number</li>
+  <li>Relationship to you</li>
+</ul>
+<p>Emergency contact data is visible only to the gym owner and authorized gym staff of the gym you have joined. It is not shared with other members or third parties.</p>
+
+<h3>1.10 Gym Information (Gym Owners and Staff)</h3>
+<p>If you operate or work at a gym on PranaFit, we collect:</p>
+<ul>
+  <li>Gym name, address, contact details</li>
+  <li>Business hours</li>
+  <li>Membership packages and pricing</li>
+  <li>Staff and trainer lists</li>
+  <li>Gym announcements you post</li>
+  <li>Challenge definitions you create</li>
 </ul>
 
-<h3>Gym Information</h3>
-<p>Gym owners and authorized staff may provide:</p>
+<h3>1.11 Payment Information</h3>
+<p>When you pay for a gym membership through PranaFit, the checkout is created using <strong>PayBridgeNP</strong>, a software checkout and payment-routing service, together with the <strong>NRB-licensed payment provider</strong> your gym uses — <strong>eSewa, Khalti, or Fonepay</strong>.</p>
+<p><strong>How the money moves:</strong></p>
 <ul>
-    <li>Gym name</li>
-    <li>Gym address</li>
-    <li>Gym contact information</li>
-    <li>Gym description</li>
-    <li>Opening hours</li>
-    <li>Membership packages</li>
-    <li>Staff information</li>
+  <li>PranaFit is a software platform. It does not hold, receive, or transfer funds at any point.</li>
+  <li>PayBridgeNP is software that routes and verifies the checkout. It is <strong>not</strong> a bank and <strong>not</strong> an NRB-licensed payment service provider or payment system operator. It does not hold, settle, or take custody of funds.</li>
+  <li>Your payment goes to the <strong>gym's own merchant account</strong> with its NRB-licensed provider (eSewa, Khalti, or Fonepay).</li>
+  <li>The provider settles the funds to the gym's registered bank account on the provider's normal settlement cycle.</li>
+</ul>
+<p><strong>What PranaFit receives and stores:</strong></p>
+<ul>
+  <li>Payment amount and currency</li>
+  <li>Payment date and time</li>
+  <li>Payment method name (eSewa, Khalti, Fonepay, cash, etc.)</li>
+  <li>Gym and member identifiers associated with the payment</li>
+  <li>Payment status (created, awaiting payment, paid, failed, expired, voided, refunded)</li>
+  <li>Transaction reference IDs generated by PayBridgeNP and/or the provider</li>
+  <li>The QR session identifier where applicable</li>
+</ul>
+<p><strong>What PranaFit does NOT collect or store:</strong></p>
+<ul>
+  <li>Card numbers, bank account numbers, wallet PINs, OTPs, or any payment credentials</li>
+  <li>Your bank login details</li>
+  <li>Your eSewa, Khalti, or Fonepay account credentials</li>
+</ul>
+<p>PayBridgeNP and the NRB-licensed provider handle payment credentials under their own terms and privacy policies. PranaFit only receives the transaction result and metadata needed to update your membership.</p>
+
+<h3>1.12 Notifications and Device Data</h3>
+<p>If you enable push notifications, we collect:</p>
+<ul>
+  <li>Your device's push notification token (via Firebase Cloud Messaging / Apple Push Notification service)</li>
+  <li>Device type and operating system version</li>
+  <li>App version</li>
+  <li>Your notification preferences (categories, quiet hours)</li>
+</ul>
+<p>Notification tokens are used solely to deliver push notifications you have opted into. You can disable notifications at any time in your device settings or in-app preferences.</p>
+
+<h3>1.13 User-Generated Content</h3>
+<p>PranaFit allows you to create and interact with content such as:</p>
+<ul>
+  <li>Challenge titles, descriptions, and results</li>
+  <li>Gym announcements (if you are gym staff or owner)</li>
+  <li>Shoutouts and comments on challenges</li>
+  <li>Public profile information shown to other users (display name, avatar, gym affiliation, rank)</li>
+</ul>
+<p>You are responsible for the content you submit. See our Terms of Service §12 for community guidelines.</p>
+
+<h3>1.14 Analytics and Diagnostic Information</h3>
+<p>We use <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to understand how the app is used and to detect crashes:</p>
+<ul>
+  <li>App events (screens viewed, features used, actions taken)</li>
+  <li>Device type, OS version, app version</li>
+  <li>Crash logs and stack traces</li>
+  <li>Performance metrics</li>
+  <li>Approximate region (derived from IP, not precise location)</li>
+</ul>
+<p>We do not use this data for advertising. We do not sell analytics data.</p>
+
+<h3>1.15 What We Do NOT Collect</h3>
+<ul>
+  <li>Precise GPS location (except if you explicitly attach a location to a specific feature you initiate)</li>
+  <li>Contact lists</li>
+  <li>SMS messages, call logs, or other phone content</li>
+  <li>Advertising identifiers (IDFA on iOS, GAID on Android) — <strong>we do not collect these</strong></li>
+  <li>Biometric data</li>
+  <li>Background microphone or camera access</li>
 </ul>
 
-<h3>Payment Tracking Information</h3>
-<p>PranaFit may store:</p>
-<ul>
-    <li>Membership payment records</li>
-    <li>Payment dates</li>
-    <li>Payment methods</li>
-    <li>Payment status</li>
-    <li>Membership renewal information</li>
-</ul>
-
-<p>PranaFit does not process payments. Payment information is recorded for gym management and tracking purposes only.</p>
-
-<h3>Analytics and Diagnostic Information</h3>
-<p>We may automatically collect:</p>
-<ul>
-    <li>Device information</li>
-    <li>App usage information</li>
-    <li>Crash reports</li>
-    <li>Performance information</li>
-</ul>
-
-<p>This information may be collected through services such as Firebase Analytics and Firebase Crashlytics.</p>
+<hr>
 
 <h2>2. How We Use Information</h2>
-
-<p>We use collected information to:</p>
+<p>We use the information we collect to:</p>
 <ul>
-    <li>Create and manage user accounts</li>
-    <li>Provide workout and nutrition features</li>
-    <li>Track fitness progress</li>
-    <li>Manage gym memberships</li>
-    <li>Maintain payment records</li>
-    <li>Provide leaderboards, points, badges, and achievements</li>
-    <li>Improve app functionality</li>
-    <li>Provide customer support</li>
-    <li>Monitor performance and reliability</li>
-    <li>Detect abuse, fraud, or unauthorized activity</li>
-    <li>Comply with legal obligations</li>
+  <li>Create and authenticate your account (including SMS OTP verification)</li>
+  <li>Deliver the fitness tracking, diet planning, and workout features</li>
+  <li>Manage your gym membership and connect you with your gym</li>
+  <li>Facilitate gym membership payments via PayBridgeNP and the gym's NRB-licensed provider</li>
+  <li>Deliver push notifications you have opted into (challenge invites, reminders, gym announcements, daily summaries)</li>
+  <li>Provide leaderboards, badges, and challenges</li>
+  <li>Operate UGC features such as challenge creation and gym announcements</li>
+  <li>Provide customer support</li>
+  <li>Detect and prevent fraud, abuse, or unauthorized access</li>
+  <li>Monitor app performance and fix crashes</li>
+  <li>Comply with legal obligations</li>
+</ul>
+<p>We do <strong>not</strong> sell your personal information.</p>
+
+<hr>
+
+<h2>3. Third-Party Service Providers</h2>
+<p>We rely on the following third-party services to operate PranaFit. Each receives only the data necessary for its function:</p>
+<table>
+  <thead><tr><th>Provider</th><th>Purpose</th><th>Data Shared</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Google Firebase</strong> (Auth, Firestore, Storage, Cloud Functions, Cloud Messaging, Analytics, Crashlytics)</td><td>Core backend, database, file storage, notifications, analytics, crash reporting</td><td>All account data, workout data, diet data, photos, device tokens, app events. Data is stored in Google Cloud regions in Asia (asia-south1 and asia-south2).</td></tr>
+    <tr><td><strong>SparrowSMS</strong> (Nepal)</td><td>SMS delivery for phone verification</td><td>Your phone number and the one-time code content only</td></tr>
+    <tr><td><strong>PayBridgeNP</strong> (software checkout and routing layer, Nepal)</td><td>Creating the checkout session, generating the QR / payment page, routing the payment to the correct provider, and sending PranaFit a signed webhook with the payment result</td><td>Payment amount, currency, your name and email, gym/member identifiers, and the payment result. <strong>PayBridgeNP is not a bank or NRB-licensed PSP/PSO and does not hold or settle funds.</strong></td></tr>
+    <tr><td><strong>eSewa / Khalti / Fonepay</strong> (NRB-licensed payment providers, Nepal)</td><td>Holding the gym's merchant account, confirming the payment, and settling funds to the gym's bank account</td><td>Your payment credentials and the transaction, handled entirely inside the provider's own app or page. PranaFit does not receive these credentials.</td></tr>
+    <tr><td><strong>Apple Push Notification service (APNs)</strong></td><td>iOS push notification delivery</td><td>Device token and notification content</td></tr>
+    <tr><td><strong>Google Play Services / Firebase Cloud Messaging</strong></td><td>Android push notification delivery</td><td>Device token and notification content</td></tr>
+  </tbody>
+</table>
+<p>We do not share your personal information with any other third party except:</p>
+<ul>
+  <li>With gyms you voluntarily join (to operate your membership)</li>
+  <li>With gym owners and staff of your gym (to manage your membership)</li>
+  <li>When required by law, legal process, or a valid government request</li>
+  <li>To protect the rights, safety, or property of PranaFit, our users, or the public</li>
 </ul>
 
-<h2>3. Workout Plans and Diet Plans</h2>
+<hr>
 
-<p>PranaFit provides workout plans and diet plans for educational and fitness-support purposes.</p>
+<h2>4. Data Retention</h2>
+<p>We keep different types of data for different periods, based on what is needed to operate the Service and what is required by law:</p>
+<table>
+  <thead><tr><th>Data Type</th><th>Retention Period</th></tr></thead>
+  <tbody>
+    <tr><td>Active account data (profile, workouts, diet, progress, notifications)</td><td>Kept while your account is active</td></tr>
+    <tr><td>Account data after you request deletion</td><td>Deleted immediately upon completion of the deletion grace period (see Account Deletion page)</td></tr>
+    <tr><td>Anonymized payment metadata records (amount, date, method, gym)</td><td>7 years, for accounting and legal compliance</td></tr>
+    <tr><td>Anonymized gym membership records</td><td>7 years, for financial audit and legal compliance</td></tr>
+    <tr><td>Notification history in-app</td><td>Deleted when you delete your account; older than 90 days is not shown in the app</td></tr>
+    <tr><td>Device push tokens</td><td>Deleted within 24 hours of you unregistering or upon account deletion</td></tr>
+    <tr><td>Analytics events</td><td>14 months (Google Analytics default retention)</td></tr>
+    <tr><td>Crash logs</td><td>90 days</td></tr>
+    <tr><td>Server application logs</td><td>30 days</td></tr>
+    <tr><td>Automated backups</td><td>30-day rolling window</td></tr>
+    <tr><td>Deletion request records (audit trail)</td><td>3 years, for compliance</td></tr>
+  </tbody>
+</table>
 
-<p>Workout plans and diet plans may be developed, curated, or assisted by artificial intelligence tools and reviewed or customized by PranaFit administrators.</p>
+<hr>
 
-<p>These plans are not medical advice and should not be relied upon as a substitute for professional healthcare guidance.</p>
-
-<h2>4. How Information Is Shared</h2>
-
-<p>We do not sell your personal information.</p>
-
-<p>We may share information:</p>
+<h2>5. Health and Sensitive Data</h2>
+<p>PranaFit processes data related to your <strong>health and fitness</strong> (workouts, body measurements, weight, dietary choices, progress photos, and — for gym members — emergency contact and health notes). We treat this data as sensitive:</p>
 <ul>
-    <li>With gyms you voluntarily join through PranaFit</li>
-    <li>With authorized gym owners and staff managing your membership</li>
-    <li>With service providers that help operate the app</li>
-    <li>When required by law or legal process</li>
-    <li>To protect users, gyms, or PranaFit from fraud, abuse, or security threats</li>
+  <li>It is only visible to you and, where relevant, to gym staff of the gym you belong to</li>
+  <li>It is never used for advertising or sold</li>
+  <li>It is stored in Google Cloud infrastructure with industry-standard encryption in transit (TLS) and at rest</li>
+  <li>You can delete it at any time by deleting specific entries or your account</li>
 </ul>
+<p><strong>Health disclaimers:</strong> PranaFit is a fitness and wellness app. It is not a medical device, and it does not diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare professional before starting any exercise or dietary program. See the Terms of Service §4–§6 for full disclaimers.</p>
 
-<h2>5. Data Storage and Security</h2>
+<hr>
 
-<p>We use commercially reasonable measures to protect information from unauthorized access, disclosure, alteration, or destruction.</p>
-
-<p>Information may be stored using cloud services including Firebase and related infrastructure providers.</p>
-
-<p>While we strive to protect information, no method of electronic storage or transmission is completely secure.</p>
-
-<h2>6. User Controls and Account Deletion</h2>
-
-<p>Users may:</p>
+<h2>6. Your Rights and Controls</h2>
+<p>You have the following rights over your personal information:</p>
 <ul>
-    <li>Update account information</li>
-    <li>Leave a gym</li>
-    <li>Delete their account</li>
+  <li><strong>Access</strong> — view all data you have provided in the app</li>
+  <li><strong>Correction</strong> — update your profile, preferences, and records</li>
+  <li><strong>Deletion</strong> — delete individual records or your entire account (see Account Deletion page)</li>
+  <li><strong>Data portability</strong> — export your account data (via the data export feature in the app, where available)</li>
+  <li><strong>Withdraw consent</strong> — disable notifications, leave a gym, or delete your account</li>
+  <li><strong>Block and report</strong> — block users who harass you and report content that violates our Terms of Service</li>
+  <li><strong>Complain</strong> — contact us at pranafitapp@gmail.com with any privacy concern</li>
 </ul>
+<p>If you are in a jurisdiction with data protection laws (e.g., GDPR in the EU, DPDP Act in India), you may have additional rights including the right to object to processing and the right to lodge a complaint with your local supervisory authority.</p>
+<p>To exercise these rights, email <strong>pranafitapp@gmail.com</strong>. We will respond within 30 days.</p>
 
-<p>When an account is deleted, we will take reasonable steps to remove or anonymize personal information, except where retention is required for legal, security, fraud prevention, or legitimate business purposes.</p>
+<hr>
 
-<h2>7. Children's Privacy</h2>
+<h2>7. Security</h2>
+<p>We use commercially reasonable measures to protect your data, including:</p>
+<ul>
+  <li>TLS encryption for all data in transit</li>
+  <li>Encryption at rest for all data stored in Google Cloud</li>
+  <li>Access controls limiting who can view member data (only your gym's owner and staff, where relevant)</li>
+  <li>Server-side rate limiting and abuse prevention for OTP verification</li>
+  <li>Regular security reviews</li>
+</ul>
+<p>No system is completely secure. If you suspect your account has been compromised, contact us immediately.</p>
 
-<p>PranaFit is not intended for children under the age of 13.</p>
+<hr>
 
-<p>We do not knowingly collect personal information from children under 13. If we become aware that such information has been collected, we will take reasonable steps to remove it.</p>
+<h2>8. Children's Privacy</h2>
+<p>PranaFit is <strong>not intended for children under 13 years of age</strong>. We do not knowingly collect personal information from children under 13. If you become aware that a child has provided us with personal information, please contact us at pranafitapp@gmail.com, and we will take reasonable steps to delete it.</p>
+<p>Users between 13 and 17 years old may use PranaFit only with parental or guardian consent. Gym owners adding members under 18 must obtain parental or guardian consent before creating the member record.</p>
 
-<h2>8. International Users</h2>
+<hr>
 
-<p>PranaFit may be used by users in multiple countries, including Nepal, Australia, the United States, and other regions.</p>
+<h2>9. International Users</h2>
+<p>PranaFit is operated from Nepal. Your data is processed and stored in Google Cloud data centers located in <strong>asia-south1 (Mumbai)</strong> and <strong>asia-south2 (Delhi)</strong>. If you use PranaFit from another country, you understand that your data will be transferred to and processed in these locations.</p>
 
-<p>By using PranaFit, you understand that information may be processed and stored in countries where our service providers operate.</p>
+<hr>
 
-<h2>9. Changes to This Privacy Policy</h2>
+<h2>10. Changes to This Privacy Policy</h2>
+<p>We may update this Privacy Policy from time to time. When we make material changes, we will post the updated policy here and update the "Last Updated" date. Continued use of PranaFit after changes take effect constitutes acceptance of the revised policy.</p>
 
-<p>We may update this Privacy Policy from time to time.</p>
+<hr>
 
-<p>Updated versions will be posted within the application or on our website and will become effective upon posting.</p>
+<h2>11. Contact Us</h2>
+<p>For privacy questions, data requests, or complaints:</p>
+<p><strong>Email:</strong> pranafitapp@gmail.com</p>
 
-<p>Your continued use of PranaFit after changes become effective constitutes acceptance of the revised Privacy Policy.</p>
-
-<h2>10. Contact Us</h2>
-
-<p>If you have questions about this Privacy Policy, you may contact us at:</p>
-
-<p>Email: <a href="mailto:pranafitapp@gmail.com">pranafitapp@gmail.com</a></p>
-
-<p>PranaFit Support</p>
-
-<div class="footer">
-    <p><strong>Contact:</strong> pranafitapp@gmail.com</p>
-    <p>© 2026 PranaFit. All rights reserved.</p>
-</div>
+<footer>
+  © 2026 PranaFit. All rights reserved.
+</footer>
 
 </body>
 </html>
